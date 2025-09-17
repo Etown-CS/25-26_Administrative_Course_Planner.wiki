@@ -20,9 +20,10 @@ Goals:
 
 Adriana Williams #2 
 
-
+--------------------------------------------------------------------------------------
 
 Persona #2 Adriana Williams
+
 ![happy-business-portrait-black-woman-planning-company-project-goals-startup-management-career-professional-employee-human-resources-manager-person-ideas-vision-success-leadership_590464-149947](https://github.com/user-attachments/assets/ddfa3169-e67f-4c38-bc13-6b4609d338e5)
 
 
