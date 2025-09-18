@@ -9,5 +9,6 @@
 ## Desired
 * Smooth transition features (loading pages, going to other pages, loading features
 * this needs to look professional, sleek, and smooth 
+* light and dark mode
 ## Aspirational
 * Aesthetically pleasing
