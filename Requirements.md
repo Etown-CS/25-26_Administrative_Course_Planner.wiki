@@ -12,3 +12,4 @@
 * light and dark mode
 ## Aspirational
 * Aesthetically pleasing
+* color code the subjects (CS = blue, Core = red)
