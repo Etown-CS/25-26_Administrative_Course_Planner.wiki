@@ -55,7 +55,7 @@ Persona #3 Johnathen Karev
 - Income: $32,000/year (part-time)
 
 
-Story: Johnathan has recently graduated and has been employed to teach Engineering 1, and they have recently moved to the area for a little while. They have been appointed as adjunct professors for the department, and they also have another job. They have been navigating both schedules and were wondering when the best time would be to have their classes scheduled.
+Story: Johnathan has recently graduated and has been employed to teach Engineering 1, and he has recently moved to the area for a little while. They have been appointed as adjunct professors for the department, and have also have another job. He has been navigating both schedules and was wondering when the best time would be to have their classes scheduled.
 
 
 Goals:
