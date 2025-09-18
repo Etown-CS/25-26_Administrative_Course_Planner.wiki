@@ -8,11 +8,12 @@ Persona #1 Maria Lopez
 - Income: $55,000/year
 
 
-Story:
+Story: Maria has been managing and overseeing the scheduling of classrooms and courses.
 
 
 
 Goals:
+- 
 
 
 
