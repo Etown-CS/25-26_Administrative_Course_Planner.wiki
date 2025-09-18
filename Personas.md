@@ -36,8 +36,10 @@ Persona #2 Adriana Williams
 Story:
 
 
-
 Goals:
+- Sees her schedule all in one place, in a calendar form.
+- Gets updates on any class to teach.
+- Sees which classrooms are open to teach in. 
 
 --------------------------------------------------------------------------------------------
 
