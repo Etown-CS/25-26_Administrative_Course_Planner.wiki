@@ -3,13 +3,13 @@
 
 Persona #1 Maria Lopez
 - Age: 38
-- Title: Administrative Coordinator
+- Title: Administrative Coordinator of CS/Engineer Department
 - Education: Bachelor’s in Business Administration
 - Income: $55,000/year
 
 
 Story:
-Maria has been managing and overseeing the scheduling of classrooms and courses for the department.
+Maria has been managing and overseeing the scheduling of classrooms and courses for the department. They work closely with all the professors and other academic staff on booking certain labs in different halls, lecture rooms, and more. All while trying to accommodate everyone's needs and even opening new course times if there is a demand. 
 
 
 
