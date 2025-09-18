@@ -12,7 +12,7 @@ Story: Maria has been managing and overseeing the scheduling of classrooms and c
 
 
 
-Goals :
+Goals:
 
 
 
