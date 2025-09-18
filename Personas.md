@@ -35,7 +35,7 @@ Persona #2 Adriana Williams
 - Income: $78,000/year
 
 
-Story:
+Story: 
 
 
 Goals:
@@ -52,11 +52,11 @@ Persona #2 Johnathen Karev
 
 - Age: 32
 - Title: Adjunct Professor 
-- Education: Master's in Mathematics 
+- Education: Master's in Engineering  
 - Income: $32,000/year (part-time)
 
 
-Story:
+Story: Johnathan has recently graduated and has been employed to teach Engineering 1, and they have recently moved to the area for a little while. They have been appointed as adjunct professors for the department, and they also have another job. They have been navigating both schedules and were wondering when the best time would be to have their classes scheduled.
 
 
 Goals:
