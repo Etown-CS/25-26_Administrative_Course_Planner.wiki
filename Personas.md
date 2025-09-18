@@ -13,8 +13,9 @@ Story: Maria has been managing and overseeing the scheduling of classrooms and c
 
 
 Goals:
-
-
+- Can communicate schedule changes to professors more easily.  
+- Can see which classrooms might need changes if capacity is full. 
+- Can effectively see what classes are on the calendar. 
 
 
 
