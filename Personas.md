@@ -43,7 +43,7 @@ Goals:
 
 --------------------------------------------------------------------------------------------
 
-Persona #2 Johnathen Karev
+Persona #3 Johnathen Karev
 
 
 ![360_F_1521769241_YRYOgTxbFfSsTtobT5ISBFZTMsbgr9ef](https://github.com/user-attachments/assets/2b6a52d2-c283-47aa-9db3-a6c4d6d5197a)
@@ -77,7 +77,7 @@ As Johnathan, I want an availability feature so I can put what times/days I am a
 As Adriana, I want a course search feature so that I can easily double-check when certain classes are being offered.
 
 #4
-As Maria, I want a profile feature so that I can see what our professors' schedules might look like. 
+As Maria, I want to see classroom capacity warnings so that I can reassign or open new sections.
 
 #5
 As Johnathan, I want a feature where I can put in days where I can't work or have other obligations I have to tend to.
