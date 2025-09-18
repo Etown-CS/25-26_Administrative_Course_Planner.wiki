@@ -1,6 +1,5 @@
-**User Stories **
+## ## **User Stories **
 
-***
 
 #1
 As Adriana, I want a calendar feature so that I can keep track of what areas are free and what is already being taught, etc...
