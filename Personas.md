@@ -27,10 +27,10 @@ Goals:
 Persona #2 Adriana Williams
 
 
-- Age:
-- Title: 
-- Education:
-- Income:
+- Age: 45
+- Title: Professor at Etown 
+- Education: Ph.D. in Computer Science 
+- Income: $78,000/year
 
 
 Story:
