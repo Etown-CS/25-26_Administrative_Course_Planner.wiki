@@ -63,3 +63,22 @@ Goals:
 - Submit availability to see when they can teach. 
 - Get alerts about last-minute classroom or time changes.
 - Communicate quickly with administration about schedule preferences or conflicts.
+
+----------------------------------------------------------------------------------------------
+
+User Stories 
+
+#1
+As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
+
+#2
+As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
+
+#3
+As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
+
+#4
+As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
+
+#5
+As <the name of one of your personas> I want a <feature> so that I can <satisfy a need>.
