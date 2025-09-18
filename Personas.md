@@ -35,7 +35,7 @@ Persona #2 Adriana Williams
 - Income: $78,000/year
 
 
-Story: 
+Story: Adriana has been a professor for over 7 years, and they have been in the department for a while now. She is very close to Maria, and they have frequently communicated, discussing which classrooms would benefit the classes more. Whether needing a bigger room for a bigger course and knowing if they should increase or keep the cap on certain classes. 
 
 
 Goals:
