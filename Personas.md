@@ -23,8 +23,8 @@ Goals:
 
 Persona #2 Jennifer McFadden
 
-<img width="197" height="233" alt="Screenshot 2025-09-25 at 1 37 04 PM" src="https://github.com/user-attachments/assets/4f68f12a-debd-41c9-aae5-5abdc328a192" />
 
+<img width="197" height="233" alt="Screenshot 2025-09-25 at 1 37 04 PM" src="https://github.com/user-attachments/assets/4f68f12a-debd-41c9-aae5-5abdc328a192" />
 
 
 - Age: 45
