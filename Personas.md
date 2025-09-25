@@ -21,9 +21,10 @@ Goals:
 
 --------------------------------------------------------------------------------------
 
-Persona #2 Adriana Williams
+Persona #2 Jennifer McFadden
 
-![happy-business-portrait-black-woman-planning-company-project-goals-startup-management-career-professional-employee-human-resources-manager-person-ideas-vision-success-leadership_590464-149947](https://github.com/user-attachments/assets/ddfa3169-e67f-4c38-bc13-6b4609d338e5)
+<img width="197" height="233" alt="Screenshot 2025-09-25 at 1 37 04 PM" src="https://github.com/user-attachments/assets/4f68f12a-debd-41c9-aae5-5abdc328a192" />
+
 
 
 - Age: 45
