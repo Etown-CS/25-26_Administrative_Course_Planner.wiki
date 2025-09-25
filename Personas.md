@@ -3,14 +3,12 @@ Persona #1  Dr.Wang
 <img width="454" height="454" alt="image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff"/>
 
 
-- Age: 38
-- Title: Administrative Coordinator of CS/Engineer Department
-- Education: Bachelor’s in Business Administration
-- Income: $55,000/year
-
+- Title: Assistant Professor at Elizabethtown College
+- Education: Doctor of Philosophy (PhD), Computer Science
 
 Story:
-Maria has been managing and overseeing the scheduling of classrooms and courses for the department. They work closely with all the professors and other academic staff on booking certain labs in different halls, lecture rooms, and more. All while trying to accommodate everyone's needs and even opening new course times if there is a demand. 
+
+Dr. Wang is a professor who teaches various classes in different areas of computer science. She has taught everything from basic courses to algorithms, app development, and web development.
 
 
 
