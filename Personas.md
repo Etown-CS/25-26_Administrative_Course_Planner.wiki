@@ -3,6 +3,7 @@ Persona #1  Dr.Wang
 <img width="197" height="258" alt="Screenshot 2025-09-25 at 1 39 55 PM" src="https://github.com/user-attachments/assets/93578358-f97f-4baf-8d0d-25bb73bd24a1" />
 
 
+
 - Title: Assistant Professor at Elizabethtown College
 - Education: Doctor of Philosophy (PhD), Computer Science
 
@@ -27,8 +28,7 @@ Persona #2 Jennifer McFadden
 <img width="197" height="233" alt="Screenshot 2025-09-25 at 1 37 04 PM" src="https://github.com/user-attachments/assets/4f68f12a-debd-41c9-aae5-5abdc328a192" />
 
 
-- Age: 45
-- Title: Professor at Etown 
+- Title: Administrative Assistant for The School of Engineering and Computer Science
 - Education: Ph.D. in Computer Science 
 - Income: $78,000/year
 
