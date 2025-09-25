@@ -1,7 +1,7 @@
 Persona #1 Dr.Wang
 
 ![alt](url)
-<img width="454" height="454" alt="image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff" />
+<img width="454" height="454" alt="image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff"/>
 
 
 - Age: 38
