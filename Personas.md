@@ -1,6 +1,8 @@
-Persona #1 Maria Lopez
+Persona #1 Dr.Wang
 
-![closeup-headshot-face-portrait-beautiful-600nw-2491646077](https://github.com/user-attachments/assets/e382ad6b-b59d-43d5-9eb0-6c28b294eedf)
+![alt](url)
+<img width="454" height="454" alt="image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff" />
+
 
 - Age: 38
 - Title: Administrative Coordinator of CS/Engineer Department
