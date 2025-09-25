@@ -32,7 +32,8 @@ Persona #2 Jennifer McFadden
 - Education: Asoociate of Science (A.S.(, Administrative Assistant and Secretarial Science
 
 
-Story: Adriana has been a professor for over 7 years, and they have been in the department for a while now. She is very close to Maria, and they have frequently communicated, discussing which classrooms would benefit the classes more. Whether needing a bigger room for a bigger course and knowing if they should increase or keep the cap on certain classes. 
+Story:
+
 
 
 Goals:
