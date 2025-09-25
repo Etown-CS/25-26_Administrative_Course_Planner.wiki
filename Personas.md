@@ -1,6 +1,8 @@
 Persona #1  Dr.Wang
 
-<img width="454" height="454" alt="image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff"/>
+<img width="454" height="454" alt=
+<img width="197" height="258" alt="Screenshot 2025-09-25 at 1 38 14 PM" src="https://github.com/user-attachments/assets/8d99a89b-383e-4e1b-ab30-2685979017a2" />
+"image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff"/>
 
 
 - Title: Assistant Professor at Elizabethtown College
