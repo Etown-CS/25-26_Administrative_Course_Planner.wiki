@@ -1,7 +1,7 @@
 Persona #1  Dr.Wang
 
 
-"image" src="https://github.com/user-attachments/assets/65ae2956-aa31-42a0-82bd-76cb26ffa1ff"/>
+![](https://www.etown.edu/depts/computer-science/images/jingwenwang.jpg)
 
 
 - Title: Assistant Professor at Elizabethtown College
