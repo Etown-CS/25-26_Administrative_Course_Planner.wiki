@@ -8,3 +8,7 @@
 
 
 ### CS Cohert Calendar 
+<img width="605" height="362" alt="Screenshot 2025-10-01 at 11 16 11 PM" src="https://github.com/user-attachments/assets/cabe7547-cdac-47e4-ab5a-d2398a6e4580" />
+
+
+- Where the user can view/generate a calendar 
