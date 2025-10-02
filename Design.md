@@ -24,4 +24,4 @@
 
 <img width="909" height="552" alt="Screenshot 2025-10-01 at 11 51 00 PM" src="https://github.com/user-attachments/assets/5b3e341a-86c9-4dbd-bf2a-6ab1e7627c11" />
 
-
+- Where the user can change their profile, availability, and access their schedule. 
