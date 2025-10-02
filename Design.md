@@ -28,6 +28,7 @@
 
 ### Color Scheme 
 
-<img width="428" height="182" alt="Screenshot 2025-10-01 at 11 59 23 PM" src="https://github.com/user-attachments/assets/f859bc2f-2798-493c-abc4-952afb2a9c2b" />
 
+
+<img width="422" height="182" alt="Screenshot 2025-10-02 at 12 00 20 AM" src="https://github.com/user-attachments/assets/d5bff9c8-b12e-409d-97f7-3afd94e7d754" />
 
