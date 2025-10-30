@@ -9,7 +9,7 @@
 
 ## Visual Clarity
 ![alt](url)
-<img width="2263" height="2267" alt="nestlogo" src="https://github.com/user-attachments/assets/bfab5ea7-2d3d-4eff-86ad-f81955ccf934" />
+<img width="100" height="100" alt="nestlogo" src="https://github.com/user-attachments/assets/bfab5ea7-2d3d-4eff-86ad-f81955ccf934" />
 
 
 
