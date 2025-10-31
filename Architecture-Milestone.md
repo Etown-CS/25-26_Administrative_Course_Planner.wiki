@@ -7,11 +7,12 @@
 **Node.js:** Back-end (Run time environment)
 
 **React:** Front-end (for mobile)
+- Displays all the UI up front.
 
 **React Native:** Front-end (Transfer to web-based)
 
 ## Package/Build Manager
-- NPM
+- NPM (For managing all Node.js dependencies and scripts.)
 
 ## Team Contributions
 
