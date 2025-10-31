@@ -16,6 +16,18 @@
 
 ## Team Contributions
 
+Lainey - LEAD
+- Has worked on the database cloud
+- Made a working calendar screen
+- Does documentation, like making milestones
+
+Aya 
+- Has mocked up the UI design for the app/website
+- Has added code to make the UI appear on the displays like the login screen
+- Worked on adding the dropdowns and home/main page
+
+Parker
+- 
 
 ## Visual Clarity
 <img width="100" height="100" alt="nestlogo" src="https://github.com/user-attachments/assets/bfab5ea7-2d3d-4eff-86ad-f81955ccf934" />
