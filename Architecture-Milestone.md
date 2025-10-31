@@ -17,19 +17,20 @@
 ## Team Contributions
 
 Lainey - LEAD
-- Has worked on the database cloud
-- Made a working calendar screen
-- Does documentation, like making milestones
+- Has worked on the database cloud.
+- Made a working calendar screen that displays the whole week and has added courses as well. 
+- Does documentation, like making milestones.
+- Currently, working on making the database connec tos the courses can all appear on the calendar screen display. 
 
 Aya 
-- Has mocked up the UI design for the app/website
-- Has added code to make the UI appear on the displays like the login screen
-- Worked on adding the dropdowns and home/main page
+- Has mocked up the UI design for the app/website.
+- Has added code to make the UI appear on the displays like the login screen.
+- Worked on adding the dropdowns and home/main page.
 - Working with Parker on doing the navigation for the login page to the home page.
 
 Parker
-- Has worked on the navigation for all the screens so that they can connect all together
-- Has worked on 
+- Has worked on the navigation for all the screens so that they can all connect all.
+- Has worked on implementing multiple components for all the different screens. 
 - Working on doing the navigation for the login page to the home page.
 
 ## Visual Clarity
