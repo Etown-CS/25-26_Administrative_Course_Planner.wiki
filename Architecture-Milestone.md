@@ -1,14 +1,14 @@
 ## Frameworks, Libraries, and Tools Used
 
-Google Firebase: Database
+**Google Firebase:** Database
 
-JavaScript: Back-end
+**JavaScript:** Back-end
 
-Node.js: Back-end (Run time environment)
+**Node.js:** Back-end (Run time environment)
 
-React: Front-end (for mobile)
+**React:** Front-end (for mobile)
 
-React Native: Front-end (Transfer to web-based)
+**React Native:** Front-end (Transfer to web-based)
 
 ## Package/Build Manager
 - NPM
