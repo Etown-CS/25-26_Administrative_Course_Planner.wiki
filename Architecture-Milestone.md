@@ -1,9 +1,13 @@
 ## Frameworks, Libraries, and Tools Used
 
 Google Firebase: Database
+
 JavaScript: Back-end
+
 Node.js: Back-end (Run time environment)
+
 React: Front-end (for mobile)
+
 React Native: Front-end (Transfer to web-based)
 
 ## Package/Build Manager
