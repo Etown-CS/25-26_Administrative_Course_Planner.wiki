@@ -7,9 +7,13 @@
 **Node.js:** Back-end (Run time environment)
 
 **React:** Front-end (for mobile)
-- Displays all the UI up front.
+- You can use the same JavaScript and React code to build a native mobile app.
+- Supports cross-platform on IOS and Android
 
 **React Native:** Front-end (Transfer to web-based)
+- Used to build the user interface (UI).
+- Displays all screens and components like buttons, forms, etc..
+- Handles user interaction (clicks, inputs, etc.) and updates the UI.
 
 ## Package/Build Manager
 - NPM (For managing all Node.js dependencies and scripts.)
