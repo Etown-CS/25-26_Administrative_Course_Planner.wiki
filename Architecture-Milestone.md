@@ -1,10 +1,14 @@
 ## Frameworks, Libraries, and Tools Used
 
 **Google Firebase:** Database
+- Stores our class data, like class times, subjects, and instructors that are teaching it.
 
 **JavaScript:** Back-end
+- Used to write logic for both the front-end and back-end.
 
 **Node.js:** Back-end (Run time environment)
+- Let's you run JavaScript outside the browser
+- Handles HTTP requests, file systems, and networking.
 
 **React:** Front-end (for mobile)
 - You can use the same JavaScript and React code to build a native mobile app.
