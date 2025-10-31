@@ -35,6 +35,7 @@ Parker
 
 ## Visual Clarity
 Logo Made
+
 <img width="100" height="100" alt="nestlogo" src="https://github.com/user-attachments/assets/bfab5ea7-2d3d-4eff-86ad-f81955ccf934" />
 
 
