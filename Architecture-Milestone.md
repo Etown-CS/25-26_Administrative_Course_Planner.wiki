@@ -1,7 +1,7 @@
 ## Frameworks, Libraries, and Tools Used
 
 **Google Firebase:** Database
-- Stores our class data, like class times, subjects, and instructors that are teaching it.
+- Stores our class data including class times (MWF, TH, etc), what major and minors the class is required for, credits, and the grade you can take the course
 
 **JavaScript:** Back-end
 - Used to write logic for both the front-end and back-end.
@@ -9,6 +9,7 @@
 **Node.js:** Back-end (Run time environment)
 - Let's you run JavaScript outside the browser
 - Handles HTTP requests, file systems, and networking.
+- Will be used for generating the times the classes can be available and which professor can teach them.
 
 **React:** Front-end (for mobile)
 - You can use the same JavaScript and React code to build a native mobile app.
@@ -24,7 +25,7 @@
 
 ## Team Contributions
 
-Lainey - LEAD
+Laney - LEAD
 - Has worked on the database cloud.
 - Made a working calendar screen that displays the whole week and has added courses as well. 
 - Does documentation, like making milestones.
@@ -35,6 +36,7 @@ Aya
 - Has added code to make the UI appear on the displays like the login screen.
 - Worked on adding the dropdowns and home/main page.
 - Working with Parker on doing the navigation for the login page to the home page.
+- Makes the wiki pages.
 
 Parker
 - Has worked on the navigation for all the screens so that they can all connect all.
